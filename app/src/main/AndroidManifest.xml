@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.pidzx.booster">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
@@ -16,7 +15,7 @@
         android:label="PidzX"
         android:supportsRtl="true"
         android:theme="@style/Theme.PidzX">
-        
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
