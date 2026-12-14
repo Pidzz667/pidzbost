@@ -14,7 +14,7 @@
         android:allowBackup="true"
         android:label="PidzX"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PidzX">
+        android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
             android:name=".MainActivity"
